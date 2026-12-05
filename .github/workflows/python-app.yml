@@ -1,6 +1,9 @@
 name: Python application
 # Se lanza con cada push y cada pull request
 on: [push, pull_request]
+# El GITHUB_TOKEN solo puede leer el código
+permissions:
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
